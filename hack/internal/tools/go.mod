@@ -23,7 +23,7 @@ tool (
 require (
 	github.com/google/go-cmp v0.7.0
 	github.com/mikefarah/yq/v4 v4.47.2
-	github.com/onsi/ginkgo/v2 v2.25.3
+	github.com/onsi/ginkgo/v2 v2.27.1
 	go.uber.org/zap v1.27.0
 	gopkg.in/op/go-logging.v1 v1.0.0-20160211212156-b2cb9fa56473
 	gopkg.in/yaml.v3 v3.0.1
